@@ -500,6 +500,7 @@ Tools for reading, watching, listening, journaling, focusing, or generating prom
 - [Ruota della Fortuna](https://github.com/29-Cu/Ruota-della-Fortuna) - Browser/self-hosted NSFW tag randomizer slot machine with multilingual tag wheels, local custom tags, and webhook forwarding to AI. `HTML` · `Web` · `ready`.
 
 ---
+- [Atelier](https://github.com/okgee/atelier-beautifier) - Work-beautifier agent: paste a character/work JSON, infer palette, fonts, layout archetype and status fields from the setting, render a genre-matched interactive UI, refine by chat with precise local edits and undo, then export as a SillyTavern theme + status-bar Regex HUD. Ships a 10-genre theme pack (xianxia / wuxia / fantasy / horror / historical / sci-fi / cyberpunk / noir / romance / modern).
 
 ## Communities & Forums
 
